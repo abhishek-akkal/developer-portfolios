@@ -81,7 +81,7 @@ This repo can serve as inspiration for your portfolio!
 - [Abdullah Waheed](https://abdullahw-portfolio.vercel.app) [Front-End Developer]
 - [Abdullah Warraich](https://abdullah-warraich-ch.vercel.app)
 - [Abdusamad Malikov](https://www.abdusamad.uz)
-- - [Abhishek Akkal](https://portfolio-ten-dusky-25.vercel.app/) [Software Engineer]
+- [Abhishek Akkal](https://portfolio-ten-dusky-25.vercel.app/) [Software Engineer]
 - [Abhay Jadhav](https://abhay.runs-on.dev) [Full Stack Developer | JavaScript | TypeScript | React | Next.js | Node.js | Python | FastAPI | AI Integration | Automation]
 - [Abhay Rana](https://abhayrana.com) [Full Stack Developer]
 - [Abhay Vachhani](https://txtnode.com/abhay-vachhani) [Full Stack Developer | DevOps Engineer | AI Engineer]
